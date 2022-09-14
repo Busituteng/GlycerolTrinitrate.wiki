@@ -1,6 +1,6 @@
 # Here is the wiki of the Glycerol Trinitrate Mod.
 
-Do you want to know how it works?
+## Do you want to know how it works?
 
 In fact, the "less memory usage" is zero memory usage.
 
